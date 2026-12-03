@@ -1,0 +1,28 @@
+'''
+def put_numbers():
+    i = int(input("Put a number: "))
+    return i
+
+for i in range(5):
+    put_numbers()
+
+    man wutda
+'''
+
+print("\n=== Python number-analysis program ===\n")
+nums = []
+
+i1 = float(input("Put your 1st number: "))
+nums.append(i1)
+i2 = float(input("Put your 2nd number: "))
+nums.append(i2)
+i3 = float(input("Put your 3rd number: "))
+nums.append(i3)
+i4 = float(input("Put your 4th number: "))
+nums.append(i4)
+i5 = float(input("Put your 5th number: "))
+nums.append(i5)
+
+print("The sum is:", sum(nums))
+print("The average is:", sum(nums) / len(nums))
+print(f"The Highest Value is: {max(nums)}, while the Lowest Value is: {min(nums)}")

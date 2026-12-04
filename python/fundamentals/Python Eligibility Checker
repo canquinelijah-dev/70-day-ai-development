@@ -1,0 +1,36 @@
+age = int(input("Please enter your age: "))
+valid = input("Got A Valid ID? (Y/N): ").lower()
+
+if age >= 18 and valid == "y":
+    print("You are eligible to vote!")
+elif age < 18 and valid == "y":
+    print("You are not eligible to vote, you are too young!")
+elif age >= 18 and valid == "n":
+    print("You are not eligible to vote, you do not have a valid ID!")
+else:
+    print("Invalid input. Please enter 'Y' or 'N' for the ID question.")
+
+'''
+python3 -u "/Users/m1tzz_/PYTHON/DAILY/eligibility_checker.py"
+m1tzz_@Elijahs-MacBook-Air PYTHON % python3 -u "/Users/m1tzz_/PYTHON/DAILY/eligibility_checker.py"
+Please enter your age: 20
+Got A Valid ID? (Y/N): y
+You are eligible to vote!
+m1tzz_@Elijahs-MacBook-Air PYTHON % python3 -u "/Users/m1tzz_/PYTHON/DAILY/eligibility_checker.py"
+Please enter your age: 17
+Got A Valid ID? (Y/N): y
+You are not eligible to vote, you are too young!
+m1tzz_@Elijahs-MacBook-Air PYTHON % python3 -u "/Users/m1tzz_/PYTHON/DAILY/eligibility_checker.py"
+Please enter your age: 20
+Got A Valid ID? (Y/N): n
+You are not eligible to vote, you do not have a valid ID!
+m1tzz_@Elijahs-MacBook-Air PYTHON % python3 -u "/Users/m1tzz_/PYTHON/DAILY/eligibility_checker.py"
+Please enter your age: 18
+Got A Valid ID? (Y/N): y
+You are eligible to vote!
+m1tzz_@Elijahs-MacBook-Air PYTHON % python3 -u "/Users/m1tzz_/PYTHON/DAILY/eligibility_checker.py"
+Please enter your age: 18
+Got A Valid ID? (Y/N): n
+You are not eligible to vote, you do not have a valid ID!
+m1tzz_@Elijahs-MacBook-Air PYTHON % 
+'''
